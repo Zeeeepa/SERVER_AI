@@ -1,0 +1,57 @@
+workspace: /home/l/SERVER_AI
+server:
+  host: 127.0.0.1
+  port: 4748
+  cors_origins: []
+port: 4748
+dashboardUrl: http://localhost:4747
+defaults: {}
+projects:
+  server-ai:
+    name: SERVER_AI
+    repo: your-org/SERVER_AI
+    path: /home/l/SERVER_AI
+    defaultBranch: main
+    sessionPrefix: serverai
+    runtime: ttyd
+    workspace: worktree
+    scm: github
+    agentConfig:
+      permissions: skip
+    setupScript: []
+    runSetupInParallel: false
+    devServerScript: []
+    cleanupScript: []
+    archiveScript: []
+    copyFiles: []
+preferences:
+  onboardingAcknowledged: false
+  codingAgent: claude-code
+  ide: vscode
+  markdownEditor: vscode
+  markdownEditorPath: ''
+  modelAccess:
+    claudeCode: api
+    codex: chatgpt
+    gemini: oauth
+    qwenCode: oauth
+  notifications:
+    soundEnabled: true
+    soundFile: abstract-sound-4
+access:
+  requireAuth: false
+  defaultRole: operator
+  trustedHeaders:
+    enabled: false
+    provider: cloudflare-access
+    emailHeader: Cf-Access-Authenticated-User-Email
+    jwtHeader: Cf-Access-Jwt-Assertion
+    teamDomain: ''
+    audience: ''
+  roles:
+    viewers: []
+    operators: []
+    admins: []
+    viewerDomains: []
+    operatorDomains: []
+    adminDomains: []
